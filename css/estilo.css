@@ -1,0 +1,197 @@
+/* CSS gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+/* CSS dos controles */
+
+.controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #222;
+}
+
+.controles .mostrador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #22f522;
+    border: 10px solid #555;
+    border-radius: 8px;
+    height: 100%;
+    width: 200px;
+    padding: 5px 10px;
+    font-size: 2rem;
+}
+
+.controles .botao {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    font-size: 2rem;
+    border: 6px solid #999;
+}
+
+.controles .botao.destaque {
+    border-color: yellow;
+}
+
+/* CSS da calcada */
+
+.calcada {
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    flex: 1;
+}
+
+/* CSS da rua */
+
+.rua {
+    display: flex;
+    align-items: center;
+    height: 100px;
+    background-color: gray;
+    border-top: 10px solid white;
+    gap: 30px;
+}
+
+.rua>.faixa {
+    flex: 1;
+    height: 10px;
+    background-color: #ddd;
+}
+
+/* CSS da árvore */
+.arvore {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.arvore::before {
+    content: '';
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    border-radius: 50%;
+}
+
+.arvore::after {
+    content: '';
+    width: 20px;
+    height: 100px;
+    background-color: brown;
+}
+
+/* CSS do prédio */
+.predio {
+    display: flex;
+    width: 500px;
+    height: 100%;
+    background-color: #319da0;
+    gap: 10px;
+}
+
+.coluna {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    background-color: #0006;
+}
+
+.andar {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    flex: 1;
+    background-color: #0006;
+    border-bottom: 2px solid white;
+}
+
+.porta {
+    display: flex;
+    align-items: center;
+    padding: 5%;
+    width: 40%;
+    height: 80%;
+    background-color: brown;
+    border: 5px solid #fff6;
+    border-bottom-width: 0;
+}
+
+.porta::after {
+    content: '';
+    width: 30%;
+    height: 15%;
+    background-color: #fff9;
+    border-radius: 5px;
+}
+
+.terreo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    border-bottom: 2px solid transparent;
+}
+
+.janela {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 40%;
+    background-color: #068888;
+    border: 5px solid #fffc;
+}
+
+.janela::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 1px;
+    border: 1px solid #fffc;
+}
+
+.janela::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    height: 1px;
+    width: 100%;
+    border: 1px solid #fffc;
+}
+
+.poco {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    background-color: white;
+}
+
+.elevador {
+    position: absolute;
+    bottom: 0;
+    width: 80%;
+    background-color: #fffa;
+    border: 3px solid black;
+    border-top-width: 10px;
+}
